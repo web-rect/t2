@@ -1,0 +1,17 @@
+@import '../../styles/variables';
+
+.pageContainer {
+  padding: $spacing-md 0;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: $spacing-lg;
+}
+
+@media (max-width: $mobile-breakpoint) {
+  .pageContainer {
+    padding: $spacing-xs 0;
+  }
+}
+

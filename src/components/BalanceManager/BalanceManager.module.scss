@@ -1,0 +1,20 @@
+@import '../../styles/variables';
+
+$operation-margin-top: $spacing-sm;
+$operation-padding: $spacing-sm;
+$operation-bg: $bg-light;
+$amount-input-font-size: $font-size-lg;
+
+.balanceOperation {
+  margin-top: $operation-margin-top;
+  padding: $operation-padding;
+  background-color: $operation-bg;
+  border-radius: $border-radius-md;
+}
+
+.amountInput {
+  font-size: $amount-input-font-size;
+  text-align: center;
+  font-weight: bold;
+}
+

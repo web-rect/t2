@@ -1,0 +1,75 @@
+@import '../../styles/variables';
+
+$container-margin-top: $spacing-md;
+$title-margin: $spacing-lg;
+$place-item-margin: $spacing-sm;
+$balance-font-size: $font-size-lg;
+$balance-color: $success-color;
+$empty-state-color: $muted-color;
+$balance-mobile-font-size: $font-size-md;
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.container {
+  margin-top: $container-margin-top;
+}
+
+.title {
+  margin-bottom: $title-margin;
+}
+
+.placeItem {
+  animation: fadeInUp 0.3s ease-out;
+  margin-bottom: $place-item-margin;
+
+  &:nth-child(1) {
+    animation-delay: 0.05s;
+  }
+
+  &:nth-child(2) {
+    animation-delay: 0.1s;
+  }
+
+  &:nth-child(3) {
+    animation-delay: 0.15s;
+  }
+
+  &:nth-child(4) {
+    animation-delay: 0.2s;
+  }
+
+  &:nth-child(5) {
+    animation-delay: 0.25s;
+  }
+
+  &:nth-child(n + 6) {
+    animation-delay: 0.3s;
+  }
+}
+
+.balanceDisplay {
+  font-size: $balance-font-size;
+  font-weight: bold;
+  color: $balance-color;
+}
+
+.emptyState {
+  text-align: center;
+  color: $empty-state-color;
+}
+
+@media (max-width: $mobile-breakpoint) {
+  .balanceDisplay {
+    font-size: $balance-mobile-font-size;
+  }
+}
+

@@ -1,0 +1,12 @@
+@import './styles/variables';
+
+.appContainer {
+  min-height: 100vh;
+  padding: $spacing-md 0;
+}
+
+@media (max-width: $mobile-breakpoint) {
+  .appContainer {
+    padding: $spacing-xs 0;
+  }
+}
